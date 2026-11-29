@@ -25,8 +25,20 @@
 <!-- 공유용 짧은 주소. 미리보기 수집기(카톡·문자)는 JS 를 안 돌리므로 이 페이지의 og 태그만 읽고,
      사람(브라우저)은 JS 로 Play 스토어로 보낸다. meta refresh 는 쓰지 않는다 — 수집기가 따라가면 Play 가 수집을 막아 미리보기가 사라진다. -->
 <script>
+  // 광고 측정: 이 주소에 붙은 utm_* 값을 Play 의 referrer 로 넘긴다 → Play Console 「사용자 획득」에서 출처별로 셈.
+  var PLAY = "https://play.google.com/store/apps/details?id=kr.zerotoone.coloring";
+  (function(){
+    var q = new URLSearchParams(location.search), r = [];
+    ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(function(k){
+      var v = q.get(k); if (v) r.push(k + "=" + encodeURIComponent(v));
+    });
+    if (r.length) PLAY += "&referrer=" + encodeURIComponent(r.join("&"));
+  })();
+  document.addEventListener("DOMContentLoaded", function(){
+    var b = document.getElementById("play-btn"); if (b) b.href = PLAY;
+  });
   if (!/bot|crawl|scrap|spider|facebookexternalhit|kakaotalk|Slackbot|Twitterbot|Discordbot|TelegramBot|WhatsApp|LinkedInBot|Googlebot/i.test(navigator.userAgent)) {
-    setTimeout(function(){ location.replace("https://play.google.com/store/apps/details?id=kr.zerotoone.coloring"); }, 300);
+    setTimeout(function(){ location.replace(PLAY); }, 300);
   }
 </script>
 </head>
@@ -35,7 +47,7 @@
 <div class="hero">
   <h1>알록 - 콕콕 누르는 색칠놀이</h1>
   <p>Google Play 로 이동합니다. 자동으로 열리지 않으면 아래 버튼을 눌러 주세요.</p>
-  <a class="btn" href="https://play.google.com/store/apps/details?id=kr.zerotoone.coloring">Google Play 에서 무료 설치</a>
+  <a class="btn" id="play-btn" href="https://play.google.com/store/apps/details?id=kr.zerotoone.coloring">Google Play 에서 무료 설치</a>
   <a class="btn ghost" href="/">알록 소개</a>
 </div>
 </div>
