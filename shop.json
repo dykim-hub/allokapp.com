@@ -1,29 +1,26 @@
 {
   "schema": 1,
   "items": [
-    {
-      "id": "coloringbook-landscape",
-      "title": "시니어 힐링 컬러링북 — 풍경에 물들다",
-      "desc": "종이에도 칠해 보세요",
-      "url": "https://link.coupang.com/a/i4h2LuQKrc"
-    },
-    {
-      "id": "pencils-faber-36",
-      "title": "파버카스텔 색연필 36색",
-      "desc": "컬러링북에 칠하기 좋아요",
-      "url": "https://link.coupang.com/a/i4h5hUOGHc"
-    },
-    {
-      "id": "magnifier-100mm",
-      "title": "고배율 돋보기 100mm",
-      "desc": "작은 글씨와 칸이 크게 보여요",
-      "url": "https://link.coupang.com/a/i4h6JBtdzU"
-    },
-    {
-      "id": "tablet-stand",
-      "title": "태블릿·휴대폰 거치대",
-      "desc": "손에 들지 않고 칠해요",
-      "url": "https://link.coupang.com/a/i4h8eZlPNs"
-    }
+    {"id": "coloringbook-landscape", "title": "시니어 힐링 컬러링북 — 풍경에 물들다", "desc": "종이에도 칠해 보세요", "url": "https://link.coupang.com/a/i4h2LuQKrc"},
+    {"id": "pencils-faber-36", "title": "파버카스텔 색연필 36색", "desc": "컬러링북에 칠하기 좋아요", "url": "https://link.coupang.com/a/i4h5hUOGHc"},
+    {"id": "magnifier-100mm", "title": "고배율 돋보기 100mm", "desc": "작은 글씨와 칸이 크게 보여요", "url": "https://link.coupang.com/a/i4h6JBtdzU"},
+    {"id": "tablet-stand", "title": "태블릿·휴대폰 거치대", "desc": "손에 들지 않고 칠해요", "url": "https://link.coupang.com/a/i4h8eZlPNs"},
+    {"id": "back-scratcher", "title": "길이 조절 효자손", "desc": "손이 안 닿는 등을 시원하게", "url": "https://link.coupang.com/a/i4j3s24W8y"},
+    {"id": "folding-cane", "title": "원목 4단 접이식 지팡이", "desc": "접어서 가방에 넣어요", "url": "https://link.coupang.com/a/i4j35bo0om"},
+    {"id": "pill-case-7", "title": "7칸 요일 약통", "desc": "요일별로 나눠 담아요", "url": "https://link.coupang.com/a/i4j4p630cS"},
+    {"id": "calendar-2027-big", "title": "2027 큰 글씨 벽걸이 달력", "desc": "음력도 함께 보여요", "url": "https://link.coupang.com/a/i4j4xcrGjA"},
+    {"id": "nail-clipper-set", "title": "손톱깎이 세트", "desc": "손톱·발톱을 한 번에", "url": "https://link.coupang.com/a/i4j4D3xG5A"},
+    {"id": "tumbler-500", "title": "보온 보냉 텀블러 500ml", "desc": "따뜻한 차를 오래 마셔요", "url": "https://link.coupang.com/a/i4j4K1ZfvE"},
+    {"id": "grip-trainer", "title": "실리콘 악력기", "desc": "손힘을 기르는 말랑한 공", "url": "https://link.coupang.com/a/i4j4R6v8ea"},
+    {"id": "sudoku-bigprint", "title": "큰글씨 스도쿠 100문제", "desc": "숫자 놀이를 종이로도", "url": "https://link.coupang.com/a/i4j5cOYo3g"},
+    {"id": "neck-massager", "title": "무선 목·어깨 마사지기", "desc": "가볍게 걸고 써요", "url": "https://link.coupang.com/a/i4j53K1GLs"},
+    {"id": "book-stand", "title": "각도 조절 독서대", "desc": "책을 세워 편하게 읽어요", "url": "https://link.coupang.com/a/i4j6aVECw8"},
+    {"id": "acupressure-slipper", "title": "쿠션 지압 슬리퍼", "desc": "집에서 발 편하게", "url": "https://link.coupang.com/a/i4j6hGDVLw"},
+    {"id": "bath-mat-nonslip", "title": "미끄럼 방지 욕실 발매트", "desc": "젖은 바닥에서도 안전하게", "url": "https://link.coupang.com/a/i4j6oBeQVM"},
+    {"id": "lap-blanket", "title": "극세사 무릎담요", "desc": "겨울에 무릎을 따뜻하게", "url": "https://link.coupang.com/a/i4j7CP7LXw"},
+    {"id": "sleep-socks", "title": "미끄럼 방지 수면양말 3켤레", "desc": "조이지 않고 포근해요", "url": "https://link.coupang.com/a/i4j7JMyLdY"},
+    {"id": "indoor-slipper", "title": "말랑한 쿠션 실내화", "desc": "발소리도 줄여 줘요", "url": "https://link.coupang.com/a/i4j7QSPZdc"},
+    {"id": "puzzle-monet-300", "title": "모네 그림 직소퍼즐 300조각", "desc": "액자까지 함께 와요", "url": "https://link.coupang.com/a/i4j7XDeIWi"},
+    {"id": "sensor-light", "title": "무선 LED 센서등", "desc": "밤에 지나가면 저절로 켜져요", "url": "https://link.coupang.com/a/i4j74IKPaC"}
   ]
 }
