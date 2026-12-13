@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-22",
+ "updated": "2026-12-13",
  "designs": [
   {
    "id": "flower-gukhwa-2",
@@ -311,50 +311,6 @@
    }
   },
   {
-   "id": "season-autumn",
-   "title": "감나무",
-   "theme": "계절·명절",
-   "regions": 75,
-   "colors": 10,
-   "added": "2026-11-22",
-   "files": {
-    "meta.json": {
-     "sha256": "cdcce72760838e2cf5653e6dbba3bca2802c15325a36df379728f15bb5d3c46c",
-     "bytes": 31508
-    },
-    "lines.png": {
-     "sha256": "395da451b1a1edf140c64ac95d9dbefcc1255a61f613a9e88cdbc07afe88b407",
-     "bytes": 107670
-    },
-    "thumb.png": {
-     "sha256": "b6472d6142ccd8e58929890ac5a5f584ea464ef3d27132fc982cad8b1ad84259",
-     "bytes": 192876
-    }
-   }
-  },
-  {
-   "id": "season-autumn-2",
-   "title": "감나무 2",
-   "theme": "계절·명절",
-   "regions": 70,
-   "colors": 9,
-   "added": "2026-11-22",
-   "files": {
-    "meta.json": {
-     "sha256": "c98f0610db4ff8dc7811848f49c5ec376999d93a752806ada8d3e6b6adb10be0",
-     "bytes": 32719
-    },
-    "lines.png": {
-     "sha256": "0c87da01e3824da237a823c0733a7a1c02e04cb334cde424e7a3178040bac267",
-     "bytes": 113086
-    },
-    "thumb.png": {
-     "sha256": "648c95265c818fefa206b8c5473576949bad0a428a320a988482d3a0446a5a33",
-     "bytes": 187342
-    }
-   }
-  },
-  {
    "id": "season-newyear-yut",
    "title": "윷놀이",
    "theme": "계절·명절",
@@ -417,72 +373,6 @@
     "thumb.png": {
      "sha256": "41f9e323c897d7ee7187c840f06738270bc1a04821753e96c9433286ede07168",
      "bytes": 238687
-    }
-   }
-  },
-  {
-   "id": "season-spring-2",
-   "title": "진달래 동산 2",
-   "theme": "계절·명절",
-   "regions": 70,
-   "colors": 10,
-   "added": "2026-11-22",
-   "files": {
-    "meta.json": {
-     "sha256": "52c3d9101fadb9bcf87550fa9db4282db98e0e5418d558f34018efe57d9e4dd2",
-     "bytes": 33797
-    },
-    "lines.png": {
-     "sha256": "39cdbacdde1d0290015c1a132c9d66fe0aea42b74cb1999983006a39d37042e8",
-     "bytes": 100428
-    },
-    "thumb.png": {
-     "sha256": "c90e28e025c1f92f5dd677d6804f346a965ccfbfd168b8df46bca5cbed64181d",
-     "bytes": 195735
-    }
-   }
-  },
-  {
-   "id": "season-summer",
-   "title": "여름 수박",
-   "theme": "계절·명절",
-   "regions": 72,
-   "colors": 9,
-   "added": "2026-11-22",
-   "files": {
-    "meta.json": {
-     "sha256": "ddbc966792db1b5f18d1068c35812567318bb26e24cd48ea415c10ca20789985",
-     "bytes": 37553
-    },
-    "lines.png": {
-     "sha256": "89040bf89003a62119117bbefe648fd905b2d0d54ae4340e746e896adc8170e9",
-     "bytes": 113101
-    },
-    "thumb.png": {
-     "sha256": "132c639849151805dccbc86b4e53e2bf6b0964da5b5ad16c051ddfb85e2ed259",
-     "bytes": 212062
-    }
-   }
-  },
-  {
-   "id": "season-summer-2",
-   "title": "여름 수박 2",
-   "theme": "계절·명절",
-   "regions": 73,
-   "colors": 11,
-   "added": "2026-11-22",
-   "files": {
-    "meta.json": {
-     "sha256": "84a0e2d1ec397822c99456ce15c322d7ef6ca3e924925b40f30507b7767e303f",
-     "bytes": 26539
-    },
-    "lines.png": {
-     "sha256": "1cfcfb4fb565213457134209921ba9612cce5b6c915593bf25544b7e175d3e5e",
-     "bytes": 96561
-    },
-    "thumb.png": {
-     "sha256": "67097be9d6346ea8c211957f9734b87475b1426882de207762c65ff46e00e348",
-     "bytes": 184056
     }
    }
   }
