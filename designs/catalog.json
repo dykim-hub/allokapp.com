@@ -399,6 +399,28 @@
    }
   },
   {
+   "id": "cute-fox",
+   "title": "여우와 붕어빵",
+   "theme": "귀여운 친구들",
+   "regions": 28,
+   "colors": 9,
+   "added": "2026-12-20",
+   "files": {
+    "meta.json": {
+     "sha256": "359840045c310651d4cd16dc4e1256296f6a700c8f5123294e74d0644ae95b1d",
+     "bytes": 17909
+    },
+    "lines.png": {
+     "sha256": "8f733343d9efcc2dc626dd58a9a75567e07a9931b9a898348c630c32b6a1dacd",
+     "bytes": 69391
+    },
+    "thumb.png": {
+     "sha256": "2bcc9a9d8137f062a53aa4eda54880b4c1bef24201f0b7439ae4f3e7838473a1",
+     "bytes": 120780
+    }
+   }
+  },
+  {
    "id": "cute-panda",
    "title": "판다와 수박",
    "theme": "귀여운 친구들",
