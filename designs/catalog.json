@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-20",
  "designs": [
   {
    "id": "flower-gukhwa-2",
@@ -373,6 +373,72 @@
     "thumb.png": {
      "sha256": "41f9e323c897d7ee7187c840f06738270bc1a04821753e96c9433286ede07168",
      "bytes": 238687
+    }
+   }
+  },
+  {
+   "id": "cute-chipmunk",
+   "title": "다람쥐와 호떡",
+   "theme": "귀여운 친구들",
+   "regions": 20,
+   "colors": 9,
+   "added": "2026-12-20",
+   "files": {
+    "meta.json": {
+     "sha256": "2b0132a3bf472cedbe9f348aecce73c509022bdf600c15a543a03daec6277343",
+     "bytes": 18010
+    },
+    "lines.png": {
+     "sha256": "0a49d15149fe0e0d5206fa19bead910a2b1e9b7495b560e7430df8372e33062b",
+     "bytes": 72990
+    },
+    "thumb.png": {
+     "sha256": "2a36d35b58415b3580b271ee4cd87a6dc008497469a05cb940eb89bf71c312c1",
+     "bytes": 124084
+    }
+   }
+  },
+  {
+   "id": "cute-panda",
+   "title": "판다와 수박",
+   "theme": "귀여운 친구들",
+   "regions": 27,
+   "colors": 10,
+   "added": "2026-12-20",
+   "files": {
+    "meta.json": {
+     "sha256": "393f9f004adaa308d0de1cd2bdfef656a88b418b5f215b0bde206ac33ad25e12",
+     "bytes": 24552
+    },
+    "lines.png": {
+     "sha256": "b5dcd37e9c22b62e26562f8ac385a2f9872849ae429eb2a5f8fdce3b3d498496",
+     "bytes": 72860
+    },
+    "thumb.png": {
+     "sha256": "fe5cba0681290bb9dfd3f2cc6a736e932c388a9fce718405c956082841284123",
+     "bytes": 143427
+    }
+   }
+  },
+  {
+   "id": "cute-raccoon",
+   "title": "너구리와 옥수수",
+   "theme": "귀여운 친구들",
+   "regions": 36,
+   "colors": 9,
+   "added": "2026-12-20",
+   "files": {
+    "meta.json": {
+     "sha256": "b0d57b2af2c0de4c49af88021c0ae37e4433fe6891d1da986e48b66189167124",
+     "bytes": 23946
+    },
+    "lines.png": {
+     "sha256": "2580a52bbbe69fe9419e6c72c24e727c0476d49ed82abda3e85985ded6b4296e",
+     "bytes": 76372
+    },
+    "thumb.png": {
+     "sha256": "9e4597fad862c068fb58cd1b0a226c9fce26cd9c0a7573b42777f0921e355945",
+     "bytes": 135121
     }
    }
   }
