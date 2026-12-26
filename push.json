@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "hour": 9,
+  "minute": 0,
+  "messages": [
+    {"title": "오늘의 그림이 도착했어요", "body": "그림을 잠깐 보고, 기억해서 칠해 보세요"}
+  ],
+  "days": {}
+}
