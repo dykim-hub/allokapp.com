@@ -465,6 +465,94 @@
    }
   },
   {
+   "id": "art-card-players",
+   "title": "카드놀이 하는 사람들",
+   "theme": "세계의 명화",
+   "regions": 38,
+   "colors": 12,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "aa1c5b003ff14f8cdb88c5164bc57302d8f85a1aca704b637e48b783aaf300e8",
+     "bytes": 15661
+    },
+    "lines.png": {
+     "sha256": "a387ae88c6d5734cba1c82985d700b84ef892b0437b23b08cd7c4d56801b90e3",
+     "bytes": 60061
+    },
+    "thumb.png": {
+     "sha256": "80362cc0c15e97aa50d21f82caa8e2e117ffa4525aa794689ca966fb09869508",
+     "bytes": 108085
+    }
+   }
+  },
+  {
+   "id": "art-irises",
+   "title": "붓꽃",
+   "theme": "세계의 명화",
+   "regions": 53,
+   "colors": 11,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "e419bde5db252ae7c3bb47edfed7af7594175c1b6fe2e2bb04b7bd4dcbb25c69",
+     "bytes": 23837
+    },
+    "lines.png": {
+     "sha256": "f41fd6e5782cd1d8fed125f8deb935ba844b7edb12cc889caa0a14551a721f16",
+     "bytes": 103350
+    },
+    "thumb.png": {
+     "sha256": "29d15cceaad79155aa4593fd411cb14ca382c3ae12261c26e08e47b63ca2d201",
+     "bytes": 180770
+    }
+   }
+  },
+  {
+   "id": "art-lady-ermine",
+   "title": "흰 담비를 안은 여인",
+   "theme": "세계의 명화",
+   "regions": 32,
+   "colors": 6,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "29984d4fc522fc6733c2cfbbfd546a1546fde0f97312b5e2b90b9fbe34823126",
+     "bytes": 15234
+    },
+    "lines.png": {
+     "sha256": "554795cf4f65d04e772610ad9430f27c0ff761ee268a5c98cb565c63fa432c98",
+     "bytes": 55530
+    },
+    "thumb.png": {
+     "sha256": "6aca69fa92b07b18992edca2cd14fde85e586b3509316310f2098981161d7502",
+     "bytes": 93292
+    }
+   }
+  },
+  {
+   "id": "art-wheatfield-crows",
+   "title": "까마귀 나는 밀밭",
+   "theme": "세계의 명화",
+   "regions": 37,
+   "colors": 6,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "aa9e6b0b0c567ea1a94a9caa6547a907d7c901e817c3a1c5347fea7d293b4bb5",
+     "bytes": 16034
+    },
+    "lines.png": {
+     "sha256": "f7c0e459b61f477c33f2bf92b17f7409cb21b143f5de5c981262a9f913496593",
+     "bytes": 64336
+    },
+    "thumb.png": {
+     "sha256": "d2b89e615568b26addcff7fc4423b78c0b49fe88c10308537396f1cf6902ecdb",
+     "bytes": 104313
+    }
+   }
+  },
+  {
    "id": "gostop-01-pine-crane",
    "title": "소나무와 학",
    "theme": "화투",
