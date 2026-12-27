@@ -465,6 +465,50 @@
    }
   },
   {
+   "id": "art-adam-hands",
+   "title": "아담의 창조",
+   "theme": "세계의 명화",
+   "regions": 15,
+   "colors": 5,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "32dd20cf941532f415f3963ad75c99639e6c4f1d1d25fcb5eb9da81cfbc3aecb",
+     "bytes": 9265
+    },
+    "lines.png": {
+     "sha256": "78e10f2ad7dfe2da00a25bd86806b77336e92c3b7a14f47cf6dfe8d8458c1e5e",
+     "bytes": 40889
+    },
+    "thumb.png": {
+     "sha256": "625b421ecb3d177bfde8fda85c47e1d1a4c266d1554fec75e90c1bc7dba0fa4b",
+     "bytes": 63183
+    }
+   }
+  },
+  {
+   "id": "art-american-gothic",
+   "title": "아메리칸 고딕",
+   "theme": "세계의 명화",
+   "regions": 44,
+   "colors": 10,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "ca26403988083e98086b3239ff60dbc4015344c34bf17873d0e80d85e58f1340",
+     "bytes": 18719
+    },
+    "lines.png": {
+     "sha256": "103aa942a9458ccc3244856417dd6aa9e7afcf7ac26cbe34500988db4bb26b2c",
+     "bytes": 60294
+    },
+    "thumb.png": {
+     "sha256": "d281082067c75bf9e51a2bee48c514257ec3bd5122f5905a2c175162ccf50dec",
+     "bytes": 108014
+    }
+   }
+  },
+  {
    "id": "art-card-players",
    "title": "카드놀이 하는 사람들",
    "theme": "세계의 명화",
@@ -527,6 +571,94 @@
     "thumb.png": {
      "sha256": "6aca69fa92b07b18992edca2cd14fde85e586b3509316310f2098981161d7502",
      "bytes": 93292
+    }
+   }
+  },
+  {
+   "id": "art-last-supper",
+   "title": "최후의 만찬",
+   "theme": "세계의 명화",
+   "regions": 47,
+   "colors": 11,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "41048c287932ab35c274189fd4ebdef6a183bdee55f901cf38a9ffd8e93ca245",
+     "bytes": 15395
+    },
+    "lines.png": {
+     "sha256": "73095572ea5346dcdf49da3eacde8a8e3fa591db60b0afc781aab4a2e466da98",
+     "bytes": 64383
+    },
+    "thumb.png": {
+     "sha256": "2b7ee7b23bff717e7dede8e300ad280dde698d91a378fa991532c05befea43cd",
+     "bytes": 111113
+    }
+   }
+  },
+  {
+   "id": "art-mondrian",
+   "title": "빨강 파랑 노랑의 구성",
+   "theme": "세계의 명화",
+   "regions": 32,
+   "colors": 7,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "31c5af7b233a43b4bf3dde869fc1c0bc4e644357dc9b49a4f7ac4edc968d6d28",
+     "bytes": 4436
+    },
+    "lines.png": {
+     "sha256": "a4240167e3655bb6a174768ac9632e48c9030a6c6c35bf4df463cfad63c1c49e",
+     "bytes": 16740
+    },
+    "thumb.png": {
+     "sha256": "b471c8b8d896c0db54169d61ec148e44725447e3389e668219c094a74860d58e",
+     "bytes": 9869
+    }
+   }
+  },
+  {
+   "id": "art-ssireum",
+   "title": "씨름",
+   "theme": "세계의 명화",
+   "regions": 38,
+   "colors": 11,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "ed65aaf6ff0ec988f7700694e24ee5d0518f34470fe707ea52cffabcdb6f5033",
+     "bytes": 27209
+    },
+    "lines.png": {
+     "sha256": "d7aa0823f92ade2b4db4b26e41b17f2cc9ec83bd2036c8b72a5a61cc1bfd78cf",
+     "bytes": 84476
+    },
+    "thumb.png": {
+     "sha256": "7b68b2403a01daceb08f447d8c76cab7bd41fedfd324be794f65c3f530af93d3",
+     "bytes": 148410
+    }
+   }
+  },
+  {
+   "id": "art-sunrise",
+   "title": "인상 해돋이",
+   "theme": "세계의 명화",
+   "regions": 50,
+   "colors": 9,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "578f11bce4f322bb5a4b8d8271f86720e7153a66165f7f3b5270d163ff40074b",
+     "bytes": 29102
+    },
+    "lines.png": {
+     "sha256": "2f02b8e03bef0efa295bb0613d353d5c03181a4397533b9e9707d3314c5f27c2",
+     "bytes": 73989
+    },
+    "thumb.png": {
+     "sha256": "4429cfca5feea9d9ddf6ccd991f4211f28ce32a49c4c0510809e6f26421ea8b2",
+     "bytes": 137757
     }
    }
   },
