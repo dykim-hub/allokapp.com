@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-27",
  "designs": [
   {
    "id": "flower-gukhwa-2",
@@ -461,6 +461,270 @@
     "thumb.png": {
      "sha256": "9e4597fad862c068fb58cd1b0a226c9fce26cd9c0a7573b42777f0921e355945",
      "bytes": 135121
+    }
+   }
+  },
+  {
+   "id": "gostop-01-pine-crane",
+   "title": "소나무와 학",
+   "theme": "화투",
+   "regions": 16,
+   "colors": 5,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "c0ba9a64b1dc21358e8eba62ed47b1585e3d08b375721fe36b2d1ba63b5b157e",
+     "bytes": 13364
+    },
+    "lines.png": {
+     "sha256": "b72b4371dcea47143f6883530ccb8a749769d3bbb81c35d5500cb91797e1276b",
+     "bytes": 61114
+    },
+    "thumb.png": {
+     "sha256": "b8dd1bad9cc15fbe73272d525daa87cdb46499c8407de9acc2d02b039f34568d",
+     "bytes": 106730
+    }
+   }
+  },
+  {
+   "id": "gostop-02-plum-warbler",
+   "title": "매화와 꾀꼬리",
+   "theme": "화투",
+   "regions": 35,
+   "colors": 4,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "9040f56637cd38c1b796bb5362a34678d3192129a64b5e5d7f2badc5933560c1",
+     "bytes": 20189
+    },
+    "lines.png": {
+     "sha256": "233589758190e7849a3aa0da2ce2f5caf8956c9fdff3db032a58d76363ce17ee",
+     "bytes": 58530
+    },
+    "thumb.png": {
+     "sha256": "0b0758b2c11184b9f4f50fa346283badfee8387d557740390b712436440094b2",
+     "bytes": 103758
+    }
+   }
+  },
+  {
+   "id": "gostop-03-cherry",
+   "title": "벚꽃",
+   "theme": "화투",
+   "regions": 18,
+   "colors": 5,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "f22101388a7661ae400d79cf8fbd0598d6ad347b16a7052270cf39339d4c3ed7",
+     "bytes": 33704
+    },
+    "lines.png": {
+     "sha256": "87108b77d77d1c9dbc9de88d7ce2566de04b43788bd7d1e1701e9f571d169dcf",
+     "bytes": 102969
+    },
+    "thumb.png": {
+     "sha256": "dfd44cc914e4d0f0d665a98b1fce115c32eb659903517b3b9d1a76a4f0ea4b5f",
+     "bytes": 183037
+    }
+   }
+  },
+  {
+   "id": "gostop-04-wisteria-cuckoo",
+   "title": "흑싸리와 두견새",
+   "theme": "화투",
+   "regions": 21,
+   "colors": 5,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "f6268cff7fd5ba17b59f841de99d8d5fb8cad1542c78ff85129637ca7b317c24",
+     "bytes": 18189
+    },
+    "lines.png": {
+     "sha256": "661cc9f92d71d318940e80c36e49b5d17d2ce8b59a624103b8efb63f71723fbb",
+     "bytes": 70878
+    },
+    "thumb.png": {
+     "sha256": "6c7207570bc2952b7ddd1ad12f20b99094d0f89aa74c6abbb48c4c790a30d4b9",
+     "bytes": 131506
+    }
+   }
+  },
+  {
+   "id": "gostop-05-iris-bridge",
+   "title": "난초와 다리",
+   "theme": "화투",
+   "regions": 24,
+   "colors": 4,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "e4fb745a1e42e149c5d684e14842f7458ab34293cc387419fb85ff205437e0b6",
+     "bytes": 13542
+    },
+    "lines.png": {
+     "sha256": "798da78d87c9d28446fb3d471653c4f68368ee3afa45e5f5ec049a890565b814",
+     "bytes": 73322
+    },
+    "thumb.png": {
+     "sha256": "b2544ad0751f9154ff3d6875c8b3932eeca4375119b2858e95453f9279f7b39d",
+     "bytes": 147562
+    }
+   }
+  },
+  {
+   "id": "gostop-06-peony-butterfly",
+   "title": "모란과 나비",
+   "theme": "화투",
+   "regions": 37,
+   "colors": 4,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "04fa3908ea74d41f1e99d41c5a78ce0a7859c08ebdd747ce241bfe33a253a442",
+     "bytes": 20993
+    },
+    "lines.png": {
+     "sha256": "fe06aeceac737ebe1603c35099e1a465039865d0f615b4cf4fa943a9369947ed",
+     "bytes": 75685
+    },
+    "thumb.png": {
+     "sha256": "e3f6c261d6656c50c120a6d3ca1727c9a418cc6254301fa15d49656d3e559558",
+     "bytes": 132520
+    }
+   }
+  },
+  {
+   "id": "gostop-07-bushclover-boar",
+   "title": "홍싸리와 멧돼지",
+   "theme": "화투",
+   "regions": 43,
+   "colors": 4,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "c2984b908430668e925395e501dccaf8ee3e04fb573d298f4a6fe062abe915f4",
+     "bytes": 18962
+    },
+    "lines.png": {
+     "sha256": "f85dc02866a56890d21fd190929a267f2a9d0e75307b003efdee8fdf6b55ed25",
+     "bytes": 66100
+    },
+    "thumb.png": {
+     "sha256": "f2adcd7ccf7d158659459dd3fabcd20ce6b318e93d4c1abad53de9ad8b157235",
+     "bytes": 117671
+    }
+   }
+  },
+  {
+   "id": "gostop-08-moon-geese",
+   "title": "보름달과 기러기",
+   "theme": "화투",
+   "regions": 15,
+   "colors": 7,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "2ecd55f684b4954b717920793ad906e5f49de7d286c3addee8a170f22822d44a",
+     "bytes": 15866
+    },
+    "lines.png": {
+     "sha256": "4342abf91dff2244453b15eae2283280206ba7fbba87b116ab97a0f4d6f13478",
+     "bytes": 75009
+    },
+    "thumb.png": {
+     "sha256": "04358748cc6effb376c7b561ff01a4451deb7ecae5170586c54d64a732d5d212",
+     "bytes": 134044
+    }
+   }
+  },
+  {
+   "id": "gostop-09-chrysanthemum-cup",
+   "title": "국화와 술잔",
+   "theme": "화투",
+   "regions": 33,
+   "colors": 4,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "e6dbd0b2ee143d239741cec27a724bfa10fd1dc2405ec34a087631333054723c",
+     "bytes": 15497
+    },
+    "lines.png": {
+     "sha256": "81012764e51cc275e0e1fd104026d5158b049403aadb9cff767c4d373edefad1",
+     "bytes": 65958
+    },
+    "thumb.png": {
+     "sha256": "f1fcef79d9a1b2c7187f4224c53f245569ca7976089adab87e58ece8f46ab174",
+     "bytes": 112997
+    }
+   }
+  },
+  {
+   "id": "gostop-10-maple-deer",
+   "title": "단풍과 사슴",
+   "theme": "화투",
+   "regions": 24,
+   "colors": 5,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "7a78084c1ab3dba80e6448d7c04c9a9229f8d2f0176226c59c84f5630424ffa8",
+     "bytes": 26575
+    },
+    "lines.png": {
+     "sha256": "43a86e278fdf577f810940a42bbc6db7743cb65026cbf0fb079fb5d72ee3b334",
+     "bytes": 93895
+    },
+    "thumb.png": {
+     "sha256": "d4432c6ba3be3c23a92640a493f1c7cfc02c150c446911f203e04ab33137c17c",
+     "bytes": 175290
+    }
+   }
+  },
+  {
+   "id": "gostop-11-paulownia-phoenix",
+   "title": "오동과 봉황",
+   "theme": "화투",
+   "regions": 29,
+   "colors": 7,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "33259f9e7bd066cdabcd8eeb1a83247120e3417fbc0890f7ff78b1bc76907dc6",
+     "bytes": 35915
+    },
+    "lines.png": {
+     "sha256": "2572889ba64acf524e0b34c4465d70e2e6c7a53b65c05efebff2ae8c56cd514f",
+     "bytes": 108969
+    },
+    "thumb.png": {
+     "sha256": "704a24e654392273972adb72110d96c1e86938e3a8dd433c701ec4c619548c32",
+     "bytes": 204652
+    }
+   }
+  },
+  {
+   "id": "gostop-12-rain-umbrella",
+   "title": "비와 우산",
+   "theme": "화투",
+   "regions": 28,
+   "colors": 7,
+   "added": "2026-12-27",
+   "files": {
+    "meta.json": {
+     "sha256": "96daea9b24fafaaefe9cd0360f6f36eedc4db9baf5c05b2c8535195c22a37ed8",
+     "bytes": 15334
+    },
+    "lines.png": {
+     "sha256": "e04d03b70feb35216ad3de2ac4137353805dae017c1d54671d3206fa802d627d",
+     "bytes": 82562
+    },
+    "thumb.png": {
+     "sha256": "82c60152e8b344625f3fdab410ab03587d9821255eac53779ee4d13f1212775d",
+     "bytes": 155186
     }
    }
   }
